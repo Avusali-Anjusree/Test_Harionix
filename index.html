@@ -1,0 +1,864 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HMS</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+        referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+
+<body>
+    <main class="main">
+        <header class="header">
+            <div class="logo">
+                <h1 class="logo-title">HMS</h1>
+            </div>
+
+            <div class="nav-container" id="nav-container">
+                <nav class="navbar">
+                    <a href="#home" class="nav-links">Home</a>
+                    <a href="#about" class="nav-links">About</a>
+                    <a href="#departments" class="nav-links">Departments</a>
+                    <a href="#doctors" class="nav-links">Doctors</a>
+                    <a href="#services" class="nav-links">Services</a>
+                </nav>
+
+                <div class="header-btns">
+                    <a href="#" class="h-shield"><i class="fa-solid fa-shield"></i></a>
+                    <a href="./pages/signin.html"><button class="h-btn">Sign In</button></a>
+                    <a href="./pages/signup.html"><button class="h-btn">Sign Up</button></a>
+                </div>
+            </div>
+
+            <button class="hamburger" id="hamburger" aria-label="Toggle navigation">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </header>
+
+        <section class="hero">
+            <div class="hero-sub">
+                <a href="#"><i class="fa-solid fa-heart-pulse"></i></a>
+                <span class="hero-subtitle">Medical & HealthCare</span>
+            </div>
+            <h1 class="hero-title">We Take Care <br>Of You Anytime</h1>
+            <p class="hero-p">Here where your Good Health Begins</p>
+            <div class="hero-btns">
+                <a href="#appointment"><button class="hero-btn1">Book Appointments</button></a>
+                <a href="#services"><button class="hero-btn2">Explore Services</button></a>
+            </div>
+        </section>
+    </main>
+
+    <section class="about-section" id="about">
+
+        <div class="about-container">
+
+            <div class="about-image">
+
+                <img src="./assets/about-img.jpg" alt="Modern hospital building">
+
+            </div>
+
+            <div class="about-content">
+
+                <span class="about-badge">
+                    ABOUT OUR HOSPITAL
+                </span>
+
+                <h2 class="about-title">
+                    Compassionate Care,
+                    <span>Advanced Healthcare</span>
+                </h2>
+
+                <p class="about-description">
+                    Our hospital combines experienced medical professionals,
+                    modern healthcare technology, and patient-centered services
+                    to provide reliable and compassionate medical care.
+                </p>
+
+                <p class="about-description">
+                    From routine consultations to specialized treatments and
+                    emergency care, our goal is to make quality healthcare
+                    accessible, comfortable, and efficient for every patient.
+                </p>
+
+                <div class="about-features">
+
+                    <div class="about-feature">
+                        <i class="fa-solid fa-user-doctor"></i>
+
+                        <div>
+                            <h3>Experienced Doctors</h3>
+                            <p>
+                                Skilled specialists dedicated to patient care.
+                            </p>
+                        </div>
+                    </div>
+
+
+                    <div class="about-feature">
+                        <i class="fa-solid fa-hospital"></i>
+
+                        <div>
+                            <h3>Modern Facilities</h3>
+                            <p>
+                                Advanced infrastructure and medical technology.
+                            </p>
+                        </div>
+                    </div>
+
+
+                    <div class="about-feature">
+                        <i class="fa-solid fa-clock"></i>
+
+                        <div>
+                            <h3>24/7 Healthcare</h3>
+                            <p>
+                                Medical assistance whenever you need it.
+                            </p>
+                        </div>
+                    </div>
+
+
+                    <div class="about-feature">
+                        <i class="fa-solid fa-heart-pulse"></i>
+
+                        <div>
+                            <h3>Patient-Centered Care</h3>
+                            <p>
+                                Healthcare designed around every patient's needs.
+                            </p>
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+    <!-- =====================================================
+     DEPARTMENTS SECTION
+===================================================== -->
+
+    <section class="departments-section" id="departments">
+
+        <div class="departments-header">
+
+            <div class="section-heading">
+
+                <span class="section-badge">
+                    OUR DEPARTMENTS
+                </span>
+
+                <h2 class="section-title">
+                    Specialized Care For
+                    <span>Every Health Need</span>
+                </h2>
+
+                <p class="section-description">
+                    Explore our specialized medical departments and
+                    find the right healthcare professionals for your needs.
+                </p>
+
+            </div>
+
+
+            <div class="department-search">
+
+                <div class="search-box">
+
+                    <i class="fa-solid fa-magnifying-glass"></i>
+
+                    <input type="text" id="departmentSearch" placeholder="Search departments...">
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- JavaScript will insert department cards here -->
+
+        <div class="departments-grid" id="departmentsContainer">
+
+        </div>
+
+
+        <!-- JavaScript can use this for loading/error messages -->
+
+        <div class="department-message" id="departmentMessage"></div>
+
+    </section>
+
+    <!-- DOCTOR SECTION  -->
+
+
+    <section class="doctors-section" id="doctors">
+
+        <div class="doctors-header">
+
+            <div class="section-heading">
+
+                <span class="section-badge">
+                    OUR DOCTORS
+                </span>
+
+                <h2 class="section-title">
+                    Meet Our
+                    <span>Medical Experts</span>
+                </h2>
+
+                <p class="section-description">
+                    Meet our experienced healthcare professionals
+                    dedicated to providing exceptional patient care.
+                </p>
+
+            </div>
+
+
+            <div class="doctor-controls">
+
+                <div class="search-box">
+
+                    <i class="fa-solid fa-magnifying-glass"></i>
+
+                    <input type="text" id="doctorSearch" placeholder="Search doctors...">
+
+                </div>
+
+
+                <select id="doctorDepartmentFilter">
+
+                    <option value="all">
+                        All Departments
+                    </option>
+
+                </select>
+
+            </div>
+
+        </div>
+
+
+        <!-- JavaScript will insert doctor cards here -->
+
+        <div class="doctors-grid" id="doctorContainer">
+        </div>
+
+
+        <div class="doctor-message" id="doctorMessage">
+        </div>
+
+    </section>
+
+    <!-- SERVICES SECTION  -->
+    <section class="services-section" id="services">
+
+        <div class="services-header">
+
+            <div class="section-heading">
+
+                <span class="section-badge">
+                    OUR SERVICES
+                </span>
+
+                <h2 class="section-title">
+                    Complete Healthcare
+                    <span>Under One Roof</span>
+                </h2>
+
+                <p class="section-description">
+                    From emergency care to preventive healthcare,
+                    we provide comprehensive medical services
+                    designed around your needs.
+                </p>
+
+            </div>
+
+
+            <div class="service-controls">
+
+                <div class="search-box">
+
+                    <i class="fa-solid fa-magnifying-glass"></i>
+
+                    <input type="text" id="serviceSearch" placeholder="Search services...">
+
+                </div>
+
+
+                <select id="serviceCategoryFilter">
+
+                    <option value="all">
+                        All Services
+                    </option>
+
+                </select>
+
+            </div>
+
+        </div>
+
+
+        <!-- JavaScript will create service cards -->
+
+        <div class="services-grid" id="servicesContainer">
+        </div>
+
+
+        <div class="service-message" id="serviceMessage">
+        </div>
+
+    </section>
+
+    <!-- Appointment Booking Section -->
+    <section class="appointment-section" id="appointment">
+
+        <div class="appointment-container">
+
+            <!-- Section Header -->
+            <div class="section-header">
+
+                <span class="section-badge">
+                    <i class="fa-solid fa-calendar-check"></i>
+                    Easy Appointment Booking
+                </span>
+
+                <h2 class="section-title">
+                    Book Your Appointment
+                </h2>
+
+                <p class="section-description">
+                    Schedule an appointment with our experienced
+                    healthcare professionals at your convenient time.
+                </p>
+
+            </div>
+
+
+            <!-- Appointment Form -->
+            <div class="appointment-card">
+
+                <form id="appointmentForm">
+
+                    <!-- Patient Information -->
+                    <div class="form-section">
+
+                        <div class="form-section-header">
+
+                            <i class="fa-solid fa-user"></i>
+
+                            <div>
+                                <h3>Patient Information</h3>
+                                <p>Please provide your basic information</p>
+                            </div>
+
+                        </div>
+
+
+                        <div class="form-grid">
+
+                            <!-- Full Name -->
+                            <div class="form-group">
+
+                                <label for="patientName">
+                                    Full Name
+                                </label>
+
+                                <input type="text" id="patientName" name="patientName"
+                                    placeholder="Enter your full name">
+                                
+                                <small class="error-message" id="patientNameError"></small>
+
+                            </div>
+
+
+                            <!-- Email -->
+                            <div class="form-group">
+
+                                <label for="patientEmail">
+                                    Email Address
+                                </label>
+
+                                <input type="email" id="patientEmail" name="patientEmail"
+                                    placeholder="Enter your email">
+
+                                <small class="error-message" id="patientEmailError"></small>
+
+                            </div>
+
+
+                            <!-- Phone -->
+                            <div class="form-group">
+
+                                <label for="patientPhone">
+                                    Phone Number
+                                </label>
+
+                                <input type="tel" id="patientPhone" name="patientPhone"
+                                    placeholder="Enter your phone number">
+
+                                <small class="error-message" id="patientPhoneError"></small>
+
+                            </div>
+
+
+                            <!-- Age -->
+                            <div class="form-group">
+
+                                <label for="patientAge">
+                                    Age
+                                </label>
+
+                                <input type="number" id="patientAge" name="patientAge" placeholder="Enter your age"
+                                   >
+
+                                <small class="error-message" id="patientAgeError"></small>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- Appointment Information -->
+                    <div class="form-section">
+
+                        <div class="form-section-header">
+
+                            <i class="fa-solid fa-calendar-days"></i>
+
+                            <div>
+                                <h3>Appointment Details</h3>
+                                <p>Select your preferred department and doctor</p>
+                            </div>
+
+                        </div>
+
+
+                        <div class="form-grid">
+
+                            <!-- Department -->
+                            <div class="form-group">
+
+                                <label for="appointmentDepartment">
+                                    Department
+                                </label>
+
+                                <select id="appointmentDepartment" name="appointmentDepartment">
+
+                                    <option value="">
+                                        Select Department
+                                    </option>
+
+                                </select>
+
+                                <small class="error-message" id="appointmentDepartmentError"></small>
+
+                            </div>
+
+
+                            <!-- Doctor -->
+                            <div class="form-group">
+
+                                <label for="appointmentDoctor">
+                                    Doctor
+                                </label>
+
+                                <select id="appointmentDoctor" name="appointmentDoctor" disabled>
+
+                                    <option value="">
+                                        Select Department First
+                                    </option>
+
+                                </select>
+
+                                <small class="error-message" id="appointmentDoctorError"></small>
+
+                            </div>
+
+
+                            <!-- Date -->
+                            <div class="form-group">
+
+                                <label for="appointmentDate">
+                                    Appointment Date
+                                </label>
+
+                                <input type="date" id="appointmentDate" name="appointmentDate">
+
+                                <small class="error-message" id="appointmentDateError"></small>
+
+                            </div>
+
+
+                            <!-- Time -->
+                            <div class="form-group">
+
+                                <label for="appointmentTime">
+                                    Appointment Time
+                                </label>
+
+                                <select id="appointmentTime" name="appointmentTime">
+
+                                    <option value="">
+                                        Select Time
+                                    </option>
+
+                                    <option value="09:00">
+                                        09:00 AM
+                                    </option>
+
+                                    <option value="10:00">
+                                        10:00 AM
+                                    </option>
+
+                                    <option value="11:00">
+                                        11:00 AM
+                                    </option>
+
+                                    <option value="12:00">
+                                        12:00 PM
+                                    </option>
+
+                                    <option value="14:00">
+                                        02:00 PM
+                                    </option>
+
+                                    <option value="15:00">
+                                        03:00 PM
+                                    </option>
+
+                                    <option value="16:00">
+                                        04:00 PM
+                                    </option>
+
+                                    <option value="17:00">
+                                        05:00 PM
+                                    </option>
+
+                                </select>
+
+                                <small class="error-message" id="appointmentTimeError"></small>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- Additional Information -->
+                    <div class="form-section">
+
+                        <div class="form-section-header">
+
+                            <i class="fa-solid fa-notes-medical"></i>
+
+                            <div>
+                                <h3>Additional Information</h3>
+                                <p>Tell us briefly about your visit</p>
+                            </div>
+
+                        </div>
+
+
+                        <div class="form-group">
+
+                            <label for="appointmentReason">
+                                Reason for Visit
+                            </label>
+
+                            <textarea id="appointmentReason" name="appointmentReason" rows="5"
+                                placeholder="Describe your reason for visiting..."></textarea>
+
+                            <small class="error-message" id="appointmentReasonError"></small>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- Form Actions -->
+                    <div class="appointment-actions">
+
+                        <button type="reset" class="appointment-btn reset-btn" id="resetAppointment">
+
+                            <i class="fa-solid fa-rotate-left"></i>
+
+                            Reset
+
+                        </button>
+
+
+                        <button type="submit" class="appointment-btn book-btn">
+
+                            <i class="fa-solid fa-calendar-check"></i>
+
+                            Book Appointment
+
+                        </button>
+
+                    </div>
+
+
+                    <!-- Form Message -->
+                    <div id="appointmentMessage" class="appointment-message"></div>
+
+                </form>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Footer Section -->
+<footer class="footer">
+
+  <div class="footer-container">
+
+    <!-- Hospital Information -->
+    <div class="footer-column footer-about">
+
+      <h2 class="footer-logo">HMS</h2>
+
+      <p class="footer-description">
+        Providing compassionate healthcare with advanced technology,
+        experienced professionals, and patient-centered services.
+      </p>
+
+      <div class="footer-socials">
+
+        <a href="#" class="social-link" aria-label="Facebook">
+          <i class="fa-brands fa-facebook-f"></i>
+        </a>
+
+        <a href="#" class="social-link" aria-label="Instagram">
+          <i class="fa-brands fa-instagram"></i>
+        </a>
+
+        <a href="#" class="social-link" aria-label="Twitter">
+          <i class="fa-brands fa-x-twitter"></i>
+        </a>
+
+        <a href="#" class="social-link" aria-label="LinkedIn">
+          <i class="fa-brands fa-linkedin-in"></i>
+        </a>
+
+      </div>
+
+    </div>
+
+
+    <!-- Quick Links -->
+    <div class="footer-column">
+
+      <h3 class="footer-heading">Quick Links</h3>
+
+      <ul class="footer-links">
+
+        <li>
+          <a href="#">
+            <i class="fa-solid fa-angle-right"></i>
+            Home
+          </a>
+        </li>
+
+        <li>
+          <a href="#about">
+            <i class="fa-solid fa-angle-right"></i>
+            About Hospital
+          </a>
+        </li>
+
+        <li>
+          <a href="#departments">
+            <i class="fa-solid fa-angle-right"></i>
+            Departments
+          </a>
+        </li>
+
+        <li>
+          <a href="#doctors">
+            <i class="fa-solid fa-angle-right"></i>
+            Doctors
+          </a>
+        </li>
+
+        <li>
+          <a href="#services">
+            <i class="fa-solid fa-angle-right"></i>
+            Services
+          </a>
+        </li>
+
+        <li>
+          <a href="#appointment">
+            <i class="fa-solid fa-angle-right"></i>
+            Appointments
+          </a>
+        </li>
+
+      </ul>
+
+    </div>
+
+
+    <!-- Departments -->
+    <div class="footer-column">
+
+      <h3 class="footer-heading">Departments</h3>
+
+      <ul class="footer-links">
+
+        <li>
+          <a href="#departments">
+            <i class="fa-solid fa-angle-right"></i>
+            Cardiology
+          </a>
+        </li>
+
+        <li>
+          <a href="#departments">
+            <i class="fa-solid fa-angle-right"></i>
+            Neurology
+          </a>
+        </li>
+
+        <li>
+          <a href="#departments">
+            <i class="fa-solid fa-angle-right"></i>
+            Orthopedics
+          </a>
+        </li>
+
+        <li>
+          <a href="#departments">
+            <i class="fa-solid fa-angle-right"></i>
+            Pediatrics
+          </a>
+        </li>
+
+        <li>
+          <a href="#departments">
+            <i class="fa-solid fa-angle-right"></i>
+            Dermatology
+          </a>
+        </li>
+
+        <li>
+          <a href="#departments">
+            <i class="fa-solid fa-angle-right"></i>
+            General Medicine
+          </a>
+        </li>
+
+      </ul>
+
+    </div>
+
+
+    <!-- Contact Information -->
+    <div class="footer-column">
+
+      <h3 class="footer-heading">Contact Us</h3>
+
+      <div class="footer-contact">
+
+        <div class="contact-item">
+
+          <div class="contact-icon">
+            <i class="fa-solid fa-location-dot"></i>
+          </div>
+
+          <p>
+            123 Healthcare Avenue,<br>
+            Hyderabad, Telangana
+          </p>
+
+        </div>
+
+
+        <div class="contact-item">
+
+          <div class="contact-icon">
+            <i class="fa-solid fa-phone"></i>
+          </div>
+
+          <p>
+            +91 98765 43210
+          </p>
+
+        </div>
+
+
+        <div class="contact-item">
+
+          <div class="contact-icon">
+            <i class="fa-solid fa-envelope"></i>
+          </div>
+
+          <p>
+            support@hms.com
+          </p>
+
+        </div>
+
+
+        <div class="contact-item">
+
+          <div class="contact-icon">
+            <i class="fa-solid fa-clock"></i>
+          </div>
+
+          <p>
+            Open 24/7
+          </p>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+
+
+  <!-- Footer Bottom -->
+  <div class="footer-bottom">
+
+    <p>
+      © 2026 HMS. All Rights Reserved.
+    </p>
+
+    <div class="footer-bottom-links">
+
+      <a href="#">Privacy Policy</a>
+
+      <span>|</span>
+
+      <a href="#">Terms & Conditions</a>
+
+    </div>
+
+  </div>
+
+</footer>
+
+<button class="back-to-top" id="backToTop" title="Back to Top">
+    <i class="fa-solid fa-arrow-up"></i>
+</button>
+    <script src="../js/script.js"></script>
+</body>
+
+</html>

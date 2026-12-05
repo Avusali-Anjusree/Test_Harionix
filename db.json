@@ -1,0 +1,167 @@
+{
+  "departments": [
+    {
+      "id": "D001",
+      "name": "Cardiology",
+      "description": "Specialized care for heart and cardiovascular conditions.",
+      "icon": "❤️"
+    },
+    {
+      "id": "D002",
+      "name": "Neurology",
+      "description": "Diagnosis and treatment of neurological disorders.",
+      "icon": "🧠"
+    },
+    {
+      "id": "D003",
+      "name": "Orthopedics",
+      "description": "Treatment for bones, joints, muscles and movement disorders.",
+      "icon": "🦴"
+    },
+    {
+      "id": "D004",
+      "name": "Pediatrics",
+      "description": "Healthcare services for infants, children and adolescents.",
+      "icon": "👶"
+    },
+    {
+      "id": "D005",
+      "name": "Dermatology",
+      "description": "Diagnosis and treatment of skin, hair and nail conditions.",
+      "icon": "🧴"
+    },
+    {
+      "id": "D006",
+      "name": "General Medicine",
+      "description": "Comprehensive diagnosis and treatment for common medical conditions.",
+      "icon": "🩺"
+    }
+  ],
+  "doctors": [
+    {
+      "id": "DOC001",
+      "name": "Dr. Sarah Johnson",
+      "specialization": "Cardiologist",
+      "department": "Cardiology",
+      "experience": 12,
+      "image": "./assets/doctors/doctor-1.jpg",
+      "available": true
+    },
+    {
+      "id": "DOC002",
+      "name": "Dr. Michael Anderson",
+      "specialization": "Neurologist",
+      "department": "Neurology",
+      "experience": 10,
+      "image": "./assets/doctors/doctor-2.jpg",
+      "available": true
+    },
+    {
+      "id": "DOC003",
+      "name": "Dr. Emily Wilson",
+      "specialization": "Orthopedic Surgeon",
+      "department": "Orthopedics",
+      "experience": 15,
+      "image": "./assets/doctors/doctor-3.jpg",
+      "available": false
+    },
+    {
+      "id": "DOC004",
+      "name": "Dr. James Carter",
+      "specialization": "Pediatrician",
+      "department": "Pediatrics",
+      "experience": 9,
+      "image": "./assets/doctors/doctor-4.jpg",
+      "available": true
+    },
+    {
+      "id": "DOC005",
+      "name": "Dr. Olivia Brown",
+      "specialization": "Dermatologist",
+      "department": "Dermatology",
+      "experience": 8,
+      "image": "./assets/doctors/doctor-5.jpg",
+      "available": true
+    },
+    {
+      "id": "DOC006",
+      "name": "Dr. Daniel Miller",
+      "specialization": "General Physician",
+      "department": "General Medicine",
+      "experience": 14,
+      "image": "./assets/doctors/doctor-6.jpg",
+      "available": true
+    }
+  ],
+  "services": [
+    {
+      "id": "S001",
+      "name": "Emergency Care",
+      "description": "24/7 emergency medical services for critical and urgent healthcare needs.",
+      "category": "Emergency",
+      "icon": "fa-solid fa-truck-medical"
+    },
+    {
+      "id": "S002",
+      "name": "Laboratory Services",
+      "description": "Accurate diagnostic testing and laboratory investigations using modern equipment.",
+      "category": "Diagnostics",
+      "icon": "fa-solid fa-flask"
+    },
+    {
+      "id": "S003",
+      "name": "Pharmacy",
+      "description": "Convenient access to prescribed medications and essential pharmaceutical services.",
+      "category": "Support",
+      "icon": "fa-solid fa-pills"
+    },
+    {
+      "id": "S004",
+      "name": "Ambulance Services",
+      "description": "Fast and reliable ambulance transportation for emergency and critical patients.",
+      "category": "Emergency",
+      "icon": "fa-solid fa-truck-medical"
+    },
+    {
+      "id": "S005",
+      "name": "Diagnostic Imaging",
+      "description": "Advanced imaging services including X-ray, ultrasound, CT and other diagnostics.",
+      "category": "Diagnostics",
+      "icon": "fa-solid fa-x-ray"
+    },
+    {
+      "id": "S006",
+      "name": "Surgical Services",
+      "description": "Comprehensive surgical care supported by experienced surgeons and modern facilities.",
+      "category": "Treatment",
+      "icon": "fa-solid fa-user-doctor"
+    },
+    {
+      "id": "S007",
+      "name": "Intensive Care",
+      "description": "Specialized critical care for patients requiring continuous medical monitoring.",
+      "category": "Treatment",
+      "icon": "fa-solid fa-heart-pulse"
+    },
+    {
+      "id": "S008",
+      "name": "Health Checkups",
+      "description": "Preventive health screening packages designed to monitor your overall wellbeing.",
+      "category": "Preventive Care",
+      "icon": "fa-solid fa-notes-medical"
+    }
+  ],
+  "appointments": [],
+  "users": [
+    {
+      "name": "Anjusree",
+      "email": "anjusreeavusali@gmail.com",
+      "phone": "9075387672",
+      "password": "1234567890",
+      "role": "patient",
+      "createdAt": "2026-09-12T09:08:10.677Z",
+      "id": "sB8NDT5UQfo"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
